@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | Forces Academy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .bg-navy { background-color: #0a192f; }
+        .text-navy { color: #0a192f; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="index.html">Forces Academy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="courses.html">Our Courses</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning px-3 active" href="admissions.html">Admissions</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER TITLE -->
+    <section class="py-5 bg-light text-center">
+        <div class="container">
+            <h2 class="fw-bold text-navy mb-2">Admission Process & Details</h2>
+            <p class="lead text-muted">Get all the information regarding application procedures, eligibility, required documents, and fee structures.</p>
+        </div>
+    </section>
+
+    <!-- MAIN ADMISSION SECTIONS -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                
+                <!-- SECTION 1: HOW TO APPLY (List Group) -->
+                <div class="col-md-6">
+                    <h4 class="fw-bold text-navy mb-3"><i class="bi bi-info-circle-fill text-warning me-2"></i>How to Apply</h4>
+                    <ol class="list-group list-group-numbered shadow-sm">
+                        <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+                            <div class="ms-2 me-auto">
+                                <div class="fw-bold">Visit the Admission Office</div>
+                                Collect the official prospectus and registration form from the main branch.
+                            </div>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+                            <div class="ms-2 me-auto">
+                                <div class="fw-bold">Fill the Registration Form</div>
+                                Enter accurate personal info and select your academic program carefully.
+                            </div>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+                            <div class="ms-2 me-auto">
+                                <div class="fw-bold">Attach Documents & Submit</div>
+                                Bring the required documents checklist and submit the form at the counter.
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- SECTION 2 & 3: ELIGIBILITY & REQUIRED DOCUMENTS -->
+                <div class="col-md-6">
+                    <!-- Eligibility Criteria -->
+                    <div class="mb-4">
+                        <h4 class="fw-bold text-navy mb-3"><i class="bi bi-check-circle-fill text-warning me-2"></i>Eligibility Criteria</h4>
+                        <div class="p-3 bg-light rounded shadow-sm border">
+                            <p class="mb-1"><strong>Matric Programs:</strong> Completion of middle school (8th Class pass) with verified certificates.</p>
+                            <p class="mb-0"><strong>Intermediate (FSc/ICS):</strong> Minimum 60% marks in Matric Science from any recognized board.</p>
+                        </div>
+                    </div>
+
+                    <!-- Required Documents (Checklist Style) -->
+                    <div>
+                        <h4 class="fw-bold text-navy mb-3"><i class="bi bi-file-earmark-arrow-up-fill text-warning me-2"></i>Required Documents Checklist</h4>
+                        <ul class="list-group shadow-sm">
+                            <li class="list-group-item"><i class="bi bi-square me-2 text-warning"></i> 4 Attested Passport Size Photographs</li>
+                            <li class="list-group-item"><i class="bi bi-square me-2 text-warning"></i> Copy of Matric / Middle School Result Card</li>
+                            <li class="list-group-item"><i class="bi bi-square me-2 text-warning"></i> Copy of Student's B-Form or CNIC</li>
+                            <li class="list-group-item"><i class="bi bi-square me-2 text-warning"></i> Copy of Father/Guardian's CNIC</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- SECTION 4: FEE STRUCTURE (Bootstrap Table) -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h4 class="fw-bold text-navy mb-3 text-center"><i class="bi bi-table text-warning me-2"></i>Program Fee Structure</h4>
+                    <div class="table-responsive shadow-sm rounded">
+                        <table class="table table-bordered table-striped table-hover align-middle text-center mb-0">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Program / Course Name</th>
+                                    <th>Admission Fee</th>
+                                    <th>Monthly Tuition Fee</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">Matric (Science / Arts)</td>
+                                    <td>Rs. 5,000</td>
+                                    <td>Rs. 3,500</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">FSc Pre-Medical / Pre-Engineering</td>
+                                    <td>Rs. 8,000</td>
+                                    <td>Rs. 6,000</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">ICS (Computer Science)</td>
+                                    <td>Rs. 8,000</td>
+                                    <td>Rs. 5,500</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Entry Test Crash Course (MDCAT/ECAT)</td>
+                                    <td>Rs. 2,000</td>
+                                    <td>Rs. 12,000 (Full Session)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 5: APPLY NOW CTA BUTTON -->
+            <div class="row mt-5">
+                <div class="col-12 text-center py-4 bg-navy text-white rounded shadow-sm">
+                    <h4 class="fw-bold mb-3">Ready to Secure Your Seat?</h4>
+                    <p class="mb-4">Admissions are currently open for the new session. Limited seats are available!</p>
+                    <a href="tel:+923001234567" class="btn btn-warning btn-lg fw-bold px-5 py-3 shadow"><i class="bi bi-telephone-fill me-2"></i>Contact Admission Office Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Forces Academy</h5>
+                    <p>Forces Academy Faisalabad is dedicated to providing quality education, fostering discipline, and ensuring proven results.</p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+                    <p><a href="about.html" class="text-white text-decoration-none">About Us</a></p>
+                    <p><a href="courses.html" class="text-white text-decoration-none">Our Courses</a></p>
+                    <p><a href="admissions.html" class="text-white text-decoration-none">Admissions</a></p>
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i> Faisalabad, Punjab, Pakistan</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> info@forcesacademy.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i> +92 300 1234567</p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="mb-4 mt-4">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-md-start">© 2026 Copyright All rights reserved by: Forces Academy Faisalabad</p>
+                </div>
+                <div class="col-md-5 col-lg-4 text-md-end">
+                    <p>Designed by <span class="text-warning">Hafsa Zahoor</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
