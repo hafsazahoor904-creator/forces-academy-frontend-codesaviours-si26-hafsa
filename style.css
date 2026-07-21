@@ -3,6 +3,11 @@
     --gold-accent: #ffd700;
 }
 
+/* Smooth Scrolling for whole page */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     overflow-x: hidden;
@@ -74,4 +79,41 @@ body {
 }
 .italic {
     font-style: italic;
+}
+
+/* ========================================== */
+/* WEEK 4 ADDITIONS                           */
+/* ========================================== */
+
+/* Floating Back to Top Button */
+#backToTopBtn {
+    display: none; /* Initially Hidden */
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+    border: none;
+    outline: none;
+    background-color: var(--navy-dark);
+    color: var(--gold-accent);
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+#backToTopBtn:hover {
+    background-color: var(--gold-accent);
+    color: var(--navy-dark);
+    transform: translateY(-4px);
+}
+
+/* Testimonial Carousel Custom Controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--navy-dark) !important;
+    padding: 15px;
+    border-radius: 50%;
 }
