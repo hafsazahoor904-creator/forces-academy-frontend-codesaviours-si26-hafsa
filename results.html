@@ -3,45 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forces Academy | Shape Your Future</title>
+    <title>Results | Forces Academy</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="./style.css">
+    <!-- SEO Meta Tags -->
+  <meta name="description" content="Forces Academy - Premier coaching institute for armed forces entry test preparation.">
+  <meta name="keywords" content="Forces Academy, test preparation, initial test, ISSB, armed forces">
+  <meta name="author" content="Forces Academy">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Forces Academy | Shape Your Future">
+  <meta property="og:description" content="Prepare for armed forces entry tests with expert guidance at Forces Academy.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top">
+    <!--  NAVBAR  -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
         <div class="container">
-            <a class="navbar-brand fw-bold tracking-wide" href="#"><i class="bi bi-shield-shaded me-2"></i>FORCES ACADEMY</a>
+            <a class="navbar-brand fw-bold text-gold" href="index.html"><i class="bi bi-shield-shaded me-2"></i>FORCES ACADEMY</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-               <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-<li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-<li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
-<li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
-<li class="nav-item"><a class="nav-link active" href="results.html">Results</a></li>
-<li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-<li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="results.html">Results</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="nav-link nav-portal-btn px-3" href="contact.html"><i class="bi bi-person-circle me-1"></i> Student Portal</a>
+                    </li>
+                    <!--  DARK MODE TOGGLE BUTTON -->
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button id="themeToggle" class="theme-toggle-btn" title="Toggle Dark/Light Mode">
+              <i id="themeIcon" class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+                </ul>
             </div>
         </div>
     </nav>
-    <!-- ================= RESULTS HERO SECTION ================= -->
-    <div class="bg-light py-5 text-center border-bottom">
-        <div class="container">
-            <h1 class="fw-bold text-dark mb-2">Students Results Portal</h1>
-            <p class="text-muted col-md-8 mx-auto">Check semester and annual performance results online. Use the filter options below to find specific class results.</p>
-        </div>
-    </div>
 
-    <!-- ================= FILTER BAR SECTION ================= -->
-    <div class="container my-4">
-        <div class="card shadow-sm p-3 bg-white border-0">
-            <div class="row g-3 align-items-center">
+    <!-- RESULTS HERO SECTION -->
+    <section class="bg-light py-5 text-center border-bottom">
+        <div class="container">
+            <h2 class="fw-bold text-navy mb-2">Students Results Portal</h2>
+            <p class="lead text-muted col-md-8 mx-auto">Check semester and annual performance results online. Use the filter options below to find specific class results.</p>
+        </div>
+    </section>
+
+    <!-- FILTER BAR SECTION  -->
+    <section class="container my-4">
+        <div class="card shadow-sm p-4 bg-white border-0 rounded-3">
+            <div class="row g-3 align-items-end">
                 <div class="col-md-4">
-                    <label class="form-label fw-semibold text-secondary small">Select Class</label>
-                    <select class="form-select">
+                    <label class="form-label fw-bold text-navy small">Select Class</label>
+                    <select class="form-select shadow-none">
                         <option selected>All Classes</option>
                         <option>9th Class</option>
                         <option>10th Class</option>
@@ -50,165 +75,192 @@
                     </select>
                 </div>
                 <div class="col-md-4">
-                    <label class="form-label fw-semibold text-secondary small">Select Year</label>
-                    <select class="form-select">
+                    <label class="form-label fw-bold text-navy small">Select Year</label>
+                    <select class="form-select shadow-none">
                         <option selected>2026</option>
                         <option>2025</option>
                         <option>2024</option>
                     </select>
                 </div>
-                <div class="col-md-4 d-flex align-items-end h-100 mt-md-4">
-                    <button class="btn btn-primary w-100 fw-bold"><i class="bi bi-filter me-2"></i>Apply Filter</button>
+                <div class="col-md-4">
+                    <button class="btn btn-navy w-100 fw-bold"><i class="bi bi-filter me-2"></i>Apply Filter</button>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- ================= RESULTS TABLE SECTION ================= -->
-    <div class="container mb-5">
-        <div class="card shadow-sm border-0 overflow-hidden">
-            <div class="bg-primary text-white px-4 py-3">
-                <h5 class="mb-0 fw-bold"><i class="bi bi-table me-2"></i>Latest Examination Results</h5>
+    <!--  RESULTS TABLE SECTION  -->
+    <section class="container mb-5">
+        <div class="card shadow-sm border-0 overflow-hidden rounded-3">
+            <div class="bg-navy text-white px-4 py-3 border-bottom border-warning border-3">
+                <h5 class="mb-0 fw-bold"><i class="bi bi-trophy-fill text-gold me-2"></i>Latest Examination Results</h5>
             </div>
             
             <!-- Table responsive wrapping wrapper -->
             <div class="table-responsive">
-                <table class="table table-hover align-middle mb-0 text-nowrap">
+                <table class="table table-hover align-middle mb-0 text-nowrap text-center">
                     <thead class="table-light">
                         <tr>
-                            <th class="ps-4">Roll No</th>
-                            <th>Student Name</th>
+                            <th class="ps-4 text-start">Roll No</th>
+                            <th class="text-start">Student Name</th>
                             <th>Class</th>
                             <th>Subject</th>
                             <th>Marks</th>
-                            <th class="pe-4 text-center">Grade</th>
+                            <th class="pe-4">Grade</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-01</td>
-                            <td>Muhammad Zain</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-01</td>
+                            <td class="text-start font-weight-bold">Muhammad Zain</td>
                             <td>12th (FSc)</td>
                             <td>Physics</td>
                             <td>92/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-success px-3 py-2">A+</span></td>
+                            <td class="pe-4"><span class="badge bg-success px-3 py-2">A+</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-02</td>
-                            <td>chaudhry zain sab</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-02</td>
+                            <td class="text-start font-weight-bold">Chaudhry Zain</td>
                             <td>12th (FSc)</td>
                             <td>Chemistry</td>
                             <td>88/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-success px-3 py-2">A+</span></td>
+                            <td class="pe-4"><span class="badge bg-success px-3 py-2">A+</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-03</td>
-                            <td>Zainab Bibi</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-03</td>
+                            <td class="text-start font-weight-bold">Zainab Bibi</td>
                             <td>10th Class</td>
                             <td>Mathematics</td>
                             <td>95/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-success px-3 py-2">A+</span></td>
+                            <td class="pe-4"><span class="badge bg-success px-3 py-2">A+</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-04</td>
-                            <td>Bilal Ahmed</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-04</td>
+                            <td class="text-start font-weight-bold">Bilal Ahmed</td>
                             <td>11th (FSc)</td>
                             <td>Biology</td>
                             <td>78/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-primary px-3 py-2">A</span></td>
+                            <td class="pe-4"><span class="badge bg-primary px-3 py-2">A</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-05</td>
-                            <td>Sana Fatima</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-05</td>
+                            <td class="text-start font-weight-bold">Sana Fatima</td>
                             <td>9th Class</td>
                             <td>Computer Science</td>
                             <td>85/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-success px-3 py-2">A+</span></td>
+                            <td class="pe-4"><span class="badge bg-success px-3 py-2">A+</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-06</td>
-                            <td>Mustafa Raza</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-06</td>
+                            <td class="text-start font-weight-bold">Mustafa Raza</td>
                             <td>10th Class</td>
                             <td>English</td>
                             <td>76/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-info text-dark px-3 py-2">B</span></td>
+                            <td class="pe-4"><span class="badge bg-info text-dark px-3 py-2">B</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-07</td>
-                            <td>Mariam Javed</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-07</td>
+                            <td class="text-start font-weight-bold">Mariam Javed</td>
                             <td>12th (FSc)</td>
                             <td>Mathematics</td>
                             <td>89/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-success px-3 py-2">A+</span></td>
+                            <td class="pe-4"><span class="badge bg-success px-3 py-2">A+</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-08</td>
-                            <td>Usman Siddique</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-08</td>
+                            <td class="text-start font-weight-bold">Usman Siddique</td>
                             <td>11th (FSc)</td>
                             <td>Chemistry</td>
                             <td>64/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-warning text-dark px-3 py-2">C</span></td>
+                            <td class="pe-4"><span class="badge bg-warning text-dark px-3 py-2">C</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-09</td>
-                            <td>Laiba Noor</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-09</td>
+                            <td class="text-start font-weight-bold">Laiba Noor</td>
                             <td>9th Class</td>
                             <td>Mathematics</td>
                             <td>91/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-success px-3 py-2">A+</span></td>
+                            <td class="pe-4"><span class="badge bg-success px-3 py-2">A+</span></td>
                         </tr>
                         <tr>
-                            <td class="ps-4 fw-semibold text-primary">FA-2026-10</td>
-                            <td>Hamza Yusuf</td>
+                            <td class="ps-4 text-start fw-bold text-navy">FA-2026-10</td>
+                            <td class="text-start font-weight-bold">Hamza Yusuf</td>
                             <td>10th Class</td>
                             <td>General Science</td>
                             <td>81/100</td>
-                            <td class="pe-4 text-center"><span class="badge bg-primary px-3 py-2">A</span></td>
+                            <td class="pe-4"><span class="badge bg-primary px-3 py-2">A</span></td>
                         </tr>
                     </tbody>
                 </table>
             </div>
             
-            <!-- Note Section inside Card Footer -->
             <div class="card-footer bg-light text-muted p-3 text-center border-top">
-                <small class="fw-semibold"><i class="bi bi-info-circle-fill text-primary me-2"></i>Note: Results are updated by administration. Contact admin for queries.</small>
+                <small class="fw-semibold"><i class="bi bi-info-circle-fill text-gold me-2"></i>Note: Results are updated directly by the administration office. Contact academic branch for rechecking requests.</small>
             </div>
         </div>
-    </div>
-    <!-- ================= FOOTER START ================= -->
-    <footer class="bg-dark text-white pt-5 pb-4 mt-auto" style="background-color: #0d1b2a !important;">
-        <div class="container text-center text-md-start">
-            <div class="row text-center text-md-start">
-                <!-- Academy Info -->
-                <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mt-3">
-                    <h5 class="text-uppercase mb-4 fw-bold text-warning"><i class="bi bi-shield-shaded me-2"></i>Forces Academy</h5>
-                    <p class="text-muted" style="font-size: 14px;">Shape Your Future with Pakistan's premium prep academy. Elite training for elite forces.</p>
+    </section>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTopBtn" title="Go to top"><i class="bi bi-arrow-up-short fs-3"></i></button>
+
+    <!--  FOOTER  -->
+    <footer class="bg-navy text-white pt-5 pb-4 mt-auto">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning"><i class="bi bi-shield-shaded me-2"></i>Forces Academy</h5>
+                    <p>Forces Academy Faisalabad is dedicated to providing quality education, fostering discipline, and ensuring proven results.</p>
                 </div>
-                <!-- Links -->
-                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-                    <h5 class="text-uppercase mb-4 fw-bold text-warning">Quick Links</h5>
-                    <p><a href="index.html" class="text-white text-decoration-none hover-link" style="font-size: 14px;">Home</a></p>
-                    <p><a href="about.html" class="text-white text-decoration-none hover-link" style="font-size: 14px;">About Us</a></p>
-                    <p><a href="courses.html" class="text-white text-decoration-none hover-link" style="font-size: 14px;">Our Courses</a></p>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+                    <p><a href="about.html" class="text-white text-decoration-none">About Us</a></p>
+                    <p><a href="courses.html" class="text-white text-decoration-none">Our Courses</a></p>
+                    <p><a href="admissions.html" class="text-white text-decoration-none">Admissions</a></p>
                 </div>
-                <!-- Contact Info -->
                 <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-                    <h5 class="text-uppercase mb-4 fw-bold text-warning">Contact</h5>
-                    <p class="text-muted" style="font-size: 14px;"><i class="bi bi-house-door-fill me-2"></i> Faisalabad, Pakistan</p>
-                    <p class="text-muted" style="font-size: 14px;"><i class="bi bi-envelope-fill me-2"></i> info@forcesacademy.com</p>
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i> Faisalabad, Punjab, Pakistan</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> info@forcesacademy.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i> +92 300 1234567</p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-twitter-x"></i></a>
+                    </div>
                 </div>
             </div>
-            <hr class="mb-4" style="background-color: #ffffff30;">
+            <hr class="mb-4 mt-4">
             <div class="row align-items-center">
-                <div class="col-md-12 text-center">
-                    <p class="text-muted" style="font-size: 13px;">© 2026 Forces Academy. All Rights Reserved. Built to Be Best.</p>
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-md-start mb-0">© 2026 Copyright All rights reserved by: Forces Academy Faisalabad</p>
+                </div>
+                <div class="col-md-5 col-lg-4 text-md-end">
+                    <p class="mb-0">Designed by <span class="text-warning">Hafsa Zahoor</span></p>
                 </div>
             </div>
         </div>
     </footer>
-    <!-- ================= FOOTER END ================= -->
 
     <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Back To Top Scroll Logic
+        const backToTopBtn = document.getElementById("backToTopBtn");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopBtn.style.display = "block";
+            } else {
+                backToTopBtn.style.display = "none";
+            }
+        };
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -3,24 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forces Academy | Contact Us</title>
+    <title>Contact Us | Forces Academy</title>
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
+    <!-- SEO Meta Tags -->
+  <meta name="description" content="Forces Academy - Premier coaching institute for armed forces entry test preparation.">
+  <meta name="keywords" content="Forces Academy, test preparation, initial test, ISSB, armed forces">
+  <meta name="author" content="Forces Academy">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Forces Academy | Shape Your Future">
+  <meta property="og:description" content="Prepare for armed forces entry tests with expert guidance at Forces Academy.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
 </head>
 <body>
 
-    <!-- ================= NAVBAR START ================= -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top">
+    <!--  NAVBAR START  -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
         <div class="container">
-            <a class="navbar-brand fw-bold tracking-wide" href="#"><i class="bi bi-shield-shaded me-2"></i>FORCES ACADEMY</a>
+            <a class="navbar-brand fw-bold text-gold" href="index.html"><i class="bi bi-shield-shaded me-2"></i>FORCES ACADEMY</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
@@ -28,26 +40,34 @@
                     <li class="nav-item"><a class="nav-link" href="results.html">Results</a></li>
                     <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
                     <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="nav-link nav-portal-btn px-3" href="contact.html"><i class="bi bi-person-circle me-1"></i> Student Portal</a>
+                    </li>
+                    <!--  DARK MODE TOGGLE BUTTON -->
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button id="themeToggle" class="theme-toggle-btn" title="Toggle Dark/Light Mode">
+              <i id="themeIcon" class="bi bi-moon-fill"></i>
+            </button>
+          </li>
                 </ul>
             </div>
         </div>
     </nav>
-    <!-- ================= NAVBAR END ================= -->
 
-    <!-- ================= CONTACT HERO SECTION ================= -->
-    <div class="bg-light py-5 text-center border-bottom">
+    <!--  CONTACT HERO SECTION  -->
+    <section class="bg-light py-5 text-center border-bottom">
         <div class="container">
-            <h1 class="fw-bold text-dark mb-2">Contact Us</h1>
-            <p class="text-muted col-md-8 mx-auto">Have queries? Reach out to us today. Our administration team is here to assist you with admissions and details.</p>
+            <h2 class="fw-bold text-navy mb-2">Get in Touch With Us</h2>
+            <p class="lead text-muted col-md-8 mx-auto">Have questions regarding admissions, courses, or campus visits? Our administrative desk is ready to support you.</p>
         </div>
-    </div>
+    </section>
 
-    <!-- ================= MAIN CONTACT & INFO SECTION ================= -->
-    <div class="container my-5">
+    <!--  MAIN CONTACT & INFO SECTION  -->
+    <section class="container my-5">
         <div class="row g-5">
             <!-- Section 1: Contact Form (Left Side) -->
             <div class="col-lg-7">
-                <div class="card shadow-sm border-0 p-4 p-md-5 bg-white">
+                <div class="card shadow-sm border-0 p-4 p-md-5 bg-white rounded-3">
                     <h3 class="fw-bold text-navy mb-4"><i class="bi bi-envelope me-2"></i>Send Us a Message</h3>
                     
                     <!-- Form Element with Validation -->
@@ -79,7 +99,7 @@
                                 <div class="invalid-feedback">Please type your message.</div>
                             </div>
                             <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold shadow-sm">Submit Message</button>
+                                <button type="submit" class="btn btn-navy btn-lg w-100 fw-bold shadow-sm">Submit Message</button>
                             </div>
                         </div>
                     </form>
@@ -95,7 +115,7 @@
             <div class="col-lg-5">
                 <div class="d-flex flex-column h-100 justify-content-between">
                     <!-- Info Card 1: Address -->
-                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white">
+                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white rounded-3">
                         <div class="d-flex align-items-center">
                             <div class="bg-primary-subtle text-primary rounded-circle p-3 me-3 fs-4"><i class="bi bi-geo-alt-fill"></i></div>
                             <div>
@@ -105,7 +125,7 @@
                         </div>
                     </div>
                     <!-- Info Card 2: Phone -->
-                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white">
+                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white rounded-3">
                         <div class="d-flex align-items-center">
                             <div class="bg-success-subtle text-success rounded-circle p-3 me-3 fs-4"><i class="bi bi-telephone-fill"></i></div>
                             <div>
@@ -115,7 +135,7 @@
                         </div>
                     </div>
                     <!-- Info Card 3: Email -->
-                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white">
+                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white rounded-3">
                         <div class="d-flex align-items-center">
                             <div class="bg-warning-subtle text-warning-emphasis rounded-circle p-3 me-3 fs-4"><i class="bi bi-envelope-at-fill"></i></div>
                             <div>
@@ -125,7 +145,7 @@
                         </div>
                     </div>
                     <!-- Info Card 4: Office Hours -->
-                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white">
+                    <div class="card shadow-sm border-0 p-4 mb-3 bg-white rounded-3">
                         <div class="d-flex align-items-center">
                             <div class="bg-info-subtle text-info-emphasis rounded-circle p-3 me-3 fs-4"><i class="bi bi-clock-fill"></i></div>
                             <div>
@@ -137,62 +157,67 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- ================= Section 3: Google Maps Embed ================= -->
-    <div class="container-fluid p-0 my-5">
+    <!--  MAP SECTION -->
+    <section class="container-fluid p-0 my-5">
         <div class="card border-0 shadow-sm rounded-0">
-            <!-- Real embedded responsive google map of Faisalabad Forces Academy area -->
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108994.4922648784!2d73.01026027376662!3d31.411651582236592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x392242a8ea0ae799%3A0x42e612ea1342249e!2sFaisalabad%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1720857100000!5m2!1sen!2s" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
-    </div>
+    </section>
 
-    <!-- ================= Section 4: Social Media Links Row ================= -->
-    <div class="container text-center mb-5">
-        <h5 class="fw-bold text-secondary mb-3">Connect With Us On Social Media</h5>
-        <div class="d-flex justify-content-center gap-3">
-            <a href="#" class="btn btn-outline-primary rounded-circle p-2 fs-5" style="width: 45px; height: 45px;"><i class="bi bi-facebook"></i></a>
-            <a href="#" class="btn btn-outline-danger rounded-circle p-2 fs-5" style="width: 45px; height: 45px;"><i class="bi bi-instagram"></i></a>
-            <a href="#" class="btn btn-outline-info rounded-circle p-2 fs-5" style="width: 45px; height: 45px;"><i class="bi bi-twitter-x"></i></a>
-            <a href="#" class="btn btn-outline-primary rounded-circle p-2 fs-5" style="width: 45px; height: 45px;"><i class="bi bi-linkedin"></i></a>
-        </div>
-    </div>
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTopBtn" title="Go to top"><i class="bi bi-arrow-up-short fs-3"></i></button>
 
-    <!-- ================= FOOTER START ================= -->
-    <footer class="bg-dark text-white pt-5 pb-4 mt-auto" style="background-color: #0d1b2a !important;">
-        <div class="container text-center text-md-start">
-            <div class="row text-center text-md-start">
-                <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mt-3">
-                    <h5 class="text-uppercase mb-4 fw-bold text-warning"><i class="bi bi-shield-shaded me-2"></i>Forces Academy</h5>
-                    <p class="text-muted" style="font-size: 14px;">Shape Your Future with Pakistan's premium prep academy. Elite training for elite forces.</p>
+    <!--  FOOTER START  -->
+    <footer class="bg-navy text-white pt-5 pb-4 mt-auto">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning"><i class="bi bi-shield-shaded me-2"></i>Forces Academy</h5>
+                    <p>Forces Academy Faisalabad is dedicated to providing quality education, fostering discipline, and ensuring proven results.</p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+                    <p><a href="about.html" class="text-white text-decoration-none">About Us</a></p>
+                    <p><a href="courses.html" class="text-white text-decoration-none">Our Courses</a></p>
+                    <p><a href="admissions.html" class="text-white text-decoration-none">Admissions</a></p>
                 </div>
                 <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-                    <h5 class="text-uppercase mb-4 fw-bold text-warning">Quick Links</h5>
-                    <p><a href="index.html" class="text-white text-decoration-none hover-link" style="font-size: 14px;">Home</a></p>
-                    <p><a href="about.html" class="text-white text-decoration-none hover-link" style="font-size: 14px;">About Us</a></p>
-                    <p><a href="courses.html" class="text-white text-decoration-none hover-link" style="font-size: 14px;">Our Courses</a></p>
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i> Faisalabad, Punjab, Pakistan</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> info@forcesacademy.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i> +92 300 1234567</p>
                 </div>
-                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-                    <h5 class="text-uppercase mb-4 fw-bold text-warning">Contact</h5>
-                    <p class="text-muted" style="font-size: 14px;"><i class="bi bi-house-door-fill me-2"></i> Faisalabad, Pakistan</p>
-                    <p class="text-muted" style="font-size: 14px;"><i class="bi bi-envelope-fill me-2"></i> info@forcesacademy.com</p>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-floating m-1 text-white"><i class="bi bi-twitter-x"></i></a>
+                    </div>
                 </div>
             </div>
-            <hr class="mb-4" style="background-color: #ffffff30;">
+            <hr class="mb-4 mt-4">
             <div class="row align-items-center">
-                <div class="col-md-12 text-center">
-                    <p class="text-muted" style="font-size: 13px;">© 2026 Forces Academy. All Rights Reserved. Built to Be Best.</p>
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-md-start mb-0">© 2026 Copyright All rights reserved by: Forces Academy Faisalabad</p>
+                </div>
+                <div class="col-md-5 col-lg-4 text-md-end">
+                    <p class="mb-0">Designed by <span class="text-warning">Hafsa Zahoor</span></p>
                 </div>
             </div>
         </div>
     </footer>
-    <!-- ================= FOOTER END ================= -->
+    <!--  FOOTER END  -->
 
     <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- JavaScript Form Validation -->
+    <!-- JavaScript Controls -->
     <script>
+        // Form Validation Logic
         const form = document.getElementById('contactForm');
         const successAlert = document.getElementById('formSuccess');
 
@@ -200,16 +225,29 @@
             event.preventDefault();
             event.stopPropagation();
 
-            // Check if form is valid using Bootstrap style validation
             if (form.checkValidity()) {
-                successAlert.classList.remove('d-none'); // Show success alert box
-                form.reset(); // Reset form text inputs
+                successAlert.classList.remove('d-none');
+                form.reset();
                 form.classList.remove('was-validated');
             } else {
                 form.classList.add('was-validated');
                 successAlert.classList.add('d-none');
             }
         }, false);
+
+        // Back To Top Scroll Logic
+        const backToTopBtn = document.getElementById("backToTopBtn");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopBtn.style.display = "block";
+            } else {
+                backToTopBtn.style.display = "none";
+            }
+        };
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
     </script>
+    <script src="script.js"></script>
 </body>
 </html>

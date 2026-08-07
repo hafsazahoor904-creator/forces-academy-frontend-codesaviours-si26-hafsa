@@ -117,3 +117,58 @@ body {
     padding: 15px;
     border-radius: 50%;
 }
+
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #f1f1f1 !important;
+}
+
+/* Dark Mode Navigation Bar */
+body.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+    border-bottom: 1px solid #333;
+}
+
+body.dark-mode .nav-link {
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode .nav-link.active {
+    color: #ffc107 !important; /* Highlight Active Link */
+}
+
+/* Dark Mode Cards, Tables & Containers */
+body.dark-mode .card,
+body.dark-mode .modal-content,
+body.dark-mode .table,
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: #1e1e1e !important;
+    color: #ffffff !important;
+    border-color: #333333 !important;
+}
+
+/* Dark Mode Footer */
+body.dark-mode footer {
+    background-color: #0d0d0d !important;
+    color: #aaaaaa !important;
+}
+
+/* Dark/Light Toggle Button Style */
+.theme-toggle-btn {
+    border: none;
+    background: transparent;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.4rem 0.8rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+body.dark-mode .theme-toggle-btn {
+    color: #ffc107; /* Yellow Sun icon in dark mode */
+}
+
+body:not(.dark-mode) .theme-toggle-btn {
+    color: #0d6efd; /* Blue Moon icon in light mode */
+}
